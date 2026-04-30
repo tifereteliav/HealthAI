@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הכנה לסדנת בינה מלאכותית - מסלול אחיות | כללית</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Heebo', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#050b14',      
+                            clalitGreen: '#4ade80', 
+                            clalitBlue: '#38bdf8',  
+                            aiCyan: '#22d3ee',      
+                            purple: '#9333ea',      
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #050b14;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+        .bg-glow {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: radial-gradient(circle at 50% 30%, rgba(56, 189, 248, 0.15) 0%, rgba(147, 51, 234, 0.1) 30%, rgba(5, 11, 20, 1) 70%);
+            z-index: -1;
+            pointer-events: none;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-aiCyan selection:text-brand-dark">
+
+    <div class="bg-glow"></div>
+
+    <!-- Header -->
+    <header class="bg-brand-dark/80 backdrop-blur-md border-b border-white/10 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <span class="text-brand-aiCyan text-4xl font-light tracking-tighter">ai</span>
+                <div class="flex flex-col leading-none">
+                    <span class="text-white font-bold text-lg">Health</span>
+                    <span class="text-brand-aiCyan text-xs tracking-wide">Israel 2026</span>
+                </div>
+            </div>
+            
+            <button class="bg-brand-clalitBlue/20 text-brand-clalitBlue p-2 rounded">
+                <i data-lucide="menu" class="w-5 h-5"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-4 py-8 space-y-12">
+
+        <!-- Hero Section -->
+        <section class="text-center space-y-6 pt-4">
+            
+            <!-- Accurate Clalit Logo -->
+            <div class="flex justify-center items-center gap-4 mb-8" dir="rtl">
+                <span class="text-[#4ade80] font-black text-6xl md:text-7xl tracking-tighter leading-none pb-1">כללית</span>
+                <svg viewBox="0 0 100 80" class="h-12 w-16 md:h-16 md:w-20" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Top Blue Chevron -->
+                    <path d="M 0 35 L 30 35 L 50 15 L 70 35 L 100 35 L 100 22 L 70 22 L 50 2 L 30 22 L 0 22 Z" fill="#38bdf8"/>
+                    <!-- Bottom Green Chevron -->
+                    <path d="M 0 45 L 30 45 L 50 65 L 70 45 L 100 45 L 100 58 L 70 58 L 50 78 L 30 58 L 0 58 Z" fill="#4ade80"/>
+                </svg>
+            </div>
+
+            <h1 class="text-3xl md:text-5xl font-bold leading-tight">
+                כנס בינה מלאכותית <br>
+                <span class="text-gray-300">בהובלה אנושית</span>
+            </h1>
+            
+            <div class="flex flex-col items-center justify-center gap-2 text-gray-400 text-sm md:text-base">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="calendar" class="w-4 h-4 text-brand-aiCyan"></i>
+                    <span>6.5.2026</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i data-lucide="map-pin" class="w-4 h-4 text-brand-aiCyan"></i>
+                    <span>מלון דיוויד אינטרקונטיננטל ת"א</span>
+                </div>
+                <div class="flex items-center gap-2 mt-2 bg-brand-purple/20 text-brand-purple px-3 py-1 rounded-full border border-brand-purple/30">
+                    <i data-lucide="users" class="w-4 h-4"></i>
+                    <span>אולם F - מסלול אחיות</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instructions Section -->
+        <section class="glass-card rounded-2xl p-6 md:p-8 text-center border-t-4 border-t-brand-clalitBlue">
+            <h2 class="text-2xl font-bold mb-4 text-brand-aiCyan">מוכנות לסדנה המעשית</h2>
+            <p class="text-gray-300 mb-6 max-w-2xl mx-auto leading-relaxed">
+                ברוכות הבאות! כדי שנוכל למקסם את זמן התרגול שלנו יחד, <strong>חובה</strong> לבצע הרשמה לכלים המופיעים מטה לפני ההגעה לסדנה. לא נתעכב על תהליכי הרשמה טכניים במהלך המפגש.
+            </p>
+
+            <!-- WhatsApp Alert -->
+            <div class="bg-brand-purple/10 border border-brand-purple/30 rounded-xl p-5 flex flex-col md:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-4 text-right">
+                    <div class="bg-brand-purple text-white p-3 rounded-full flex-shrink-0">
+                        <i data-lucide="smartphone" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white text-lg">קבוצת ווטסאפ מלווה</h3>
+                        <p class="text-gray-400 text-sm">לשאלות על חיבורים ושיתוף תוצרים במהלך הסדנה.</p>
+                    </div>
+                </div>
+                <a href="https://chat.whatsapp.com/Kri9DezGkta0AKjPfFQfWa" target="_blank" rel="noopener noreferrer" class="w-full md:w-auto bg-brand-purple hover:bg-purple-600 text-white font-bold py-3 px-6 rounded-lg text-center transition-colors shadow-[0_0_15px_rgba(147,51,234,0.4)] flex items-center justify-center gap-2 whitespace-nowrap relative z-20 cursor-pointer">
+                    <span>הצטרפות לקבוצה</span>
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Unified Tools List -->
+        <section class="space-y-6">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-1 h-8 bg-brand-clalitBlue rounded-full shadow-[0_0_10px_rgba(56,189,248,0.5)]"></div>
+                <h3 class="text-2xl font-bold text-white">כלים דיגיטליים - חובה לבצע הרשמה מראש</h3>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                
+                <!-- ChatGPT -->
+                <div class="glass-card relative z-10 rounded-xl p-6 hover:bg-white/5 transition-colors border-r-2 border-r-brand-clalitGreen">
+                    <div class="flex justify-between items-start mb-3">
+                        <h4 class="font-bold text-xl text-white">ChatGPT</h4>
+                        <i data-lucide="message-square" class="text-brand-clalitGreen w-5 h-5"></i>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-5 min-h-[40px]">מודל שפה רב עוצמה מבית OpenAI. נדרש לפתוח חשבון עם כתובת אימייל או חשבון גוגל/אפל.</p>
+                    <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-brand-clalitGreen/10 hover:bg-brand-clalitGreen/20 text-brand-clalitGreen border border-brand-clalitGreen/50 py-2.5 rounded transition-colors font-medium relative z-20 cursor-pointer">
+                        הרשמה ל-ChatGPT
+                    </a>
+                </div>
+
+                <!-- Gemini -->
+                <div class="glass-card relative z-10 rounded-xl p-6 hover:bg-white/5 transition-colors border-r-2 border-r-brand-clalitBlue">
+                    <div class="flex justify-between items-start mb-3">
+                        <h4 class="font-bold text-xl text-white">Gemini</h4>
+                        <i data-lucide="sparkles" class="text-brand-clalitBlue w-5 h-5"></i>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-5 min-h-[40px]">מודל ה-AI של גוגל. מומלץ להתחבר עם חשבון הגוגל (Gmail) האישי שלכן.</p>
+                    <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-brand-clalitBlue/10 hover:bg-brand-clalitBlue/20 text-brand-clalitBlue border border-brand-clalitBlue/50 py-2.5 rounded transition-colors font-medium relative z-20 cursor-pointer">
+                        הרשמה ל-Gemini
+                    </a>
+                </div>
+
+                <!-- OpenEvidence -->
+                <div class="glass-card relative z-10 rounded-xl p-6 hover:bg-white/5 transition-colors border-r-2 border-r-gray-400">
+                    <div class="flex justify-between items-start mb-3">
+                        <h4 class="font-bold text-xl text-white">OpenEvidence</h4>
+                        <i data-lucide="stethoscope" class="text-gray-300 w-5 h-5"></i>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-5 min-h-[40px]">מנוע חיפוש רפואי קליני מבוסס AI לצוותי רפואה. נדרש תהליך הרשמה קצר ליצירת חשבון מקצועי.</p>
+                    <a href="https://www.openevidence.com/" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-gray-800 hover:bg-gray-700 text-white border border-gray-600 py-2.5 rounded transition-colors font-medium relative z-20 cursor-pointer">
+                        הרשמה ל-OpenEvidence
+                    </a>
+                </div>
+
+                <!-- Perplexity -->
+                <div class="glass-card relative z-10 rounded-xl p-6 hover:bg-white/5 transition-colors border-r-2 border-r-brand-aiCyan">
+                    <div class="flex justify-between items-start mb-3">
+                        <h4 class="font-bold text-xl text-white">Perplexity AI</h4>
+                        <i data-lucide="search" class="text-brand-aiCyan w-5 h-5"></i>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-5 min-h-[40px]">מנוע חיפוש מבוסס בינה מלאכותית המספק תשובות מגובות במקורות בזמן אמת מהאינטרנט.</p>
+                    <a href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-brand-aiCyan/10 hover:bg-brand-aiCyan/20 text-brand-aiCyan border border-brand-aiCyan/50 py-2.5 rounded transition-colors font-medium relative z-20 cursor-pointer">
+                        הרשמה ל-Perplexity
+                    </a>
+                </div>
+
+                <!-- Consensus -->
+                <div class="glass-card relative z-10 rounded-xl p-6 hover:bg-white/5 transition-colors border-r-2 border-r-brand-purple">
+                    <div class="flex justify-between items-start mb-3">
+                        <h4 class="font-bold text-xl text-white">Consensus</h4>
+                        <i data-lucide="book-open" class="text-brand-purple w-5 h-5"></i>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-5 min-h-[40px]">מנוע חיפוש מחקרי שסורק מאמרים מדעיים אקדמיים ומספק תשובות מבוססות ספרות רפואית.</p>
+                    <a href="https://consensus.app/" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-brand-purple/10 hover:bg-brand-purple/20 text-brand-purple border border-brand-purple/50 py-2.5 rounded transition-colors font-medium relative z-20 cursor-pointer">
+                        הרשמה ל-Consensus
+                    </a>
+                </div>
+
+                <!-- Napkin AI -->
+                <div class="glass-card relative z-10 rounded-xl p-6 hover:bg-white/5 transition-colors border-r-2 border-r-[#fcd34d]">
+                    <div class="flex justify-between items-start mb-3">
+                        <h4 class="font-bold text-xl text-white">Napkin AI</h4>
+                        <i data-lucide="pen-tool" class="text-yellow-300 w-5 h-5"></i>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-5 min-h-[40px]">כלי ליצירה אוטומטית של תרשימים, אינפוגרפיקות ומפות חשיבה מתוך טקסט כתוב.</p>
+                    <a href="https://www.napkin.ai/" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-yellow-400/10 hover:bg-yellow-400/20 text-yellow-300 border border-yellow-400/50 py-2.5 rounded transition-colors font-medium relative z-20 cursor-pointer">
+                        הרשמה ל-Napkin
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 mt-12 py-8 text-center text-gray-500">
+        <p class="text-sm">מחכות לראותכן/ם בכנס!</p>
+        <p class="text-xs mt-2 font-bold tracking-wide">צוות חדשנות באחיות</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
